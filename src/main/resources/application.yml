@@ -1,0 +1,13 @@
+
+server:
+  name: appWebCakeCandy
+  port: 8761
+
+spring:
+  application:
+    name: eureka-server
+
+eureka:
+  client:
+    register-with-eureka: false
+    fetch-registry: false
